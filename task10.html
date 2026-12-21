@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Webpage</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+
+  
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0f172a;
+      padding: 15px 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .logo img {
+      width: 36px;
+      height: 36px;
+      background-color: #38bdf8;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #e2e8f0;
+      font-size: 16px;
+      padding: 6px 12px;
+    }
+
+    .nav-links a:hover {
+      background-color: #1e293b;
+      color: #38bdf8;
+      border-radius: 4px;
+    }
+
+    
+    .banner {
+      background-color: #1e3a8a;
+      background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('banner.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .banner h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .banner p {
+      font-size: 18px;
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+
+    .banner-btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px 28px;
+      border-radius: 5px;
+    }
+
+    .banner-btn:hover {
+      background-color: #7dd3fc;
+    }
+
+   
+    .gallery-section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .gallery-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #0f172a;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .image-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+      padding-bottom: 15px;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background-color: #cbd5e1;
+      display: block;
+    }
+
+    .image-card h3 {
+      margin: 15px 0 8px;
+      font-size: 18px;
+    }
+
+    .image-card p {
+      padding: 0 15px;
+      font-size: 14px;
+      color: #475569;
+    }
+
+    
+    footer {
+      background-color: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">
+        <img src="logo.png" alt="Logo">
+        <span>ExploreWorld</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="home" class="banner">
+    <h1>Discover Amazing Places</h1>
+    <p>Explore breathtaking destinations, photography, and travel stories from around the globe.</p>
+    <a href="#gallery" class="banner-btn">Explore Gallery</a>
+  </section>
+  <section id="gallery" class="gallery-section">
+    <h2>Featured Destinations</h2>
+
+    <div class="image-grid">
+      <div class="image-card">
+        <img src="img1.jpg" alt="Mountain View">
+        <h3>Misty Mountains</h3>
+        <p>Peaceful sunrise views above the clouds in the northern highlands.</p>
+      </div>
+
+      <div class="image-card">
+        <img src="img2.jpg" alt="Sunny Beach">
+        <h3>Golden Coastline</h3>
+        <p>Crystal clear blue waters and warm sandy beaches along the coast.</p>
+      </div>
+
+      <div class="image-card">
+        <img src="img3.jpg" alt="Green Forest">
+        <h3>Emerald Forest</h3>
+        <p>Quiet walking trails surrounded by tall trees and fresh mountain air.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 ExploreWorld. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
